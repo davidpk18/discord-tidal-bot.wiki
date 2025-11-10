@@ -33,7 +33,7 @@ GOOGLE_API_KEY=your_google_api_key
 TIDAL_DL_NG_PROCESS_PATH=path_to_process
 ```
 
-### 5. Deploy and start program:
+### 5. Deploy commands and start program:
 
 ```bash
 node deploy-commands.js
