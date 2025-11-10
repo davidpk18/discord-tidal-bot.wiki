@@ -42,11 +42,9 @@ node index.js
 ```
 ## GOOGLE CSE AND API
 
-![Client ID for .env](guide/photos/googlecse.png)
+<img width="715" height="543" alt="googlecse" src="https://github.com/user-attachments/assets/59f93be9-0f2b-4004-9e0d-3c3f8377c491" />
+<img width="717" height="598" alt="googlecsefilter" src="https://github.com/user-attachments/assets/1856556c-627f-4097-bea5-2f6b7d6038aa" />
+<img width="745" height="595" alt="api-page-redirect-on-cse-page" src="https://github.com/user-attachments/assets/1b6dc73f-14da-4029-9f25-4e73c9f50792" />
+<img width="1030" height="539" alt="apilocation" src="https://github.com/user-attachments/assets/e3a5c44d-027a-461c-bb6d-680405b8476a" />
 
-![Filtering Suggestions](guide/photos/googlecsefilter.png)
-
-![CSE Redirect to API](guide/photos/api-page-redirect-on-cse-page.png)
-
-![Google API for .env](guide/photos/apilocation.png)
 
